@@ -1,0 +1,36 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+
+# Packaging and editor output
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# DocuWare inputs, exports, extracted working copies, and previews
+*.dwf
+*.zip
+*.pdf
+*.png
+*_preview.html
+_OLD/
+/Monatliche Abrechnung - ÜHRB_*/
+
+# Superseded local prototype
+/script.py
